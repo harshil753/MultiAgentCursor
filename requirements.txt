@@ -1,0 +1,13 @@
+# Agno Framework - Multi-agent AI framework
+agno
+
+# OpenAI SDK (required for OpenRouter models in Agno)
+openai
+
+# Environment variable management
+python-dotenv
+
+# Google Search tools (for web search functionality)
+googlesearch-python
+pycountry
+
